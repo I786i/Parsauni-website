@@ -1,0 +1,70 @@
+.polling-container {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+}
+
+.poll-card {
+  width: 100%;
+  max-width: 800px;
+  background: #fff;
+  padding: 25px;
+  border-radius: 15px;
+}
+
+.poll-title {
+  font-weight: 700;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.member-row {
+  padding: 12px;
+  border-radius: 10px;
+  margin-bottom: 15px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.member-row:hover {
+  background: #f5f7ff;
+  transform: translateY(-2px);
+}
+
+.member-name {
+  font-weight: 600;
+  color: #444;
+}
+
+.vote-percent {
+  font-weight: 600;
+  color: #666;
+}
+
+.progress {
+  height: 10px;
+  background: #eee;
+  border-radius: 50px;
+  overflow: hidden;
+}
+
+.progress-bar {
+  height: 100%;
+  background: linear-gradient(90deg, #ff416c, #ff4b2b);
+  border-radius: 50px;
+  transition: width 0.5s ease-in-out;
+}
+
+
+/* Mobile */
+
+@media (max-width: 768px) {
+.polling-container {
+  min-height: 80vh;
+  padding: 20px;
+
+}
+.poll-title {
+  font-size: 20px;
+}
+
+}

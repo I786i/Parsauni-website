@@ -1,0 +1,67 @@
+
+.card:hover {
+  transform: translateY(-5px);
+  transition: 0.3s;
+}
+
+/* Remove default styles */
+.custom-accordion .accordion-item {
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  margin-bottom: 10px;
+  overflow: hidden;
+}
+
+/* Button style */
+.custom-accordion .accordion-button {
+  background: #f8f9fa;
+  font-weight: 500;
+  padding: 15px;
+  border: none;
+  box-shadow: none;
+
+}
+
+/* Remove default arrow */
+.custom-accordion .accordion-button::after {
+  display: none;
+}
+
+/* Add + icon on right */
+.custom-accordion .accordion-button::before {
+  content: "+";
+  position: relative;
+  left: 95%;
+  font-size: 25px;
+  color: #198754;
+  font-weight: bold;
+}
+
+/* Change to - when open */
+.custom-accordion .accordion-button:not(.collapsed)::before {
+  content: "−";
+}
+
+/* Active state */
+.custom-accordion .accordion-button:not(.collapsed) {
+  background: #ffffff;
+  color: #000;
+}
+
+/* Body */
+.custom-accordion .accordion-body {
+  background: #fff;
+  padding: 15px;
+  border-top: 1px solid #eee;
+}
+/* Add + symbol */
+
+@media (max-width: 768px){
+table{
+  font-size: 12px;
+}
+
+.margin-footer{
+  margin-bottom: 115px;
+}
+}

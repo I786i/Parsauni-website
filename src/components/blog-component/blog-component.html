@@ -1,0 +1,27 @@
+<section class="container mt-3">
+  <div *ngFor="let poll of polls" class="polling-container d-flex justify-content-center align-items-center mt-4">
+
+    <div class="poll-card shadow-lg">
+
+      <h2 class="poll-title text-center">{{ poll.title }}</h2>
+
+      <div *ngFor="let member of poll.members" class="member-row" (click)="castVote(member)">
+
+        <div class="d-flex justify-content-between align-items-center mb-1">
+          <span class="member-name">{{ member.name }}</span>
+          <span class="vote-percent">
+            {{ getPercentage(member.votes, poll.members) | number:'1.0-1' }}%
+          </span>
+        </div>
+
+        <div class="progress">
+          <div class="progress-bar" [style.width.%]="getPercentage(member.votes, poll.members)">
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+</section>

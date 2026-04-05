@@ -1,0 +1,67 @@
+<section class="container">
+
+  <div class="mb-2 mt-2 d-flex justify-content-end" aria-label="breadcrumb">
+
+    <ol class="breadcrumb">
+      <li class="breadcrumb-item"><a routerLink="../home">Home</a></li>
+      <li class="breadcrumb-item active" aria-current="page">Directory</li>
+    </ol>
+
+  </div>
+  <div class="card shadow-lg border-0 rounded-4 overflow-hidden my-4">
+
+    <!-- Dynamic Heading -->
+
+    <div class=" bg-primary text-white p-3">
+      <h4 class="fw-bold mb-3">
+        {{ activeTab === 'directory' ? 'Directory' : 'Helpline Numbers' }}
+      </h4>
+    </div>
+
+    <!-- DIRECTORY -->
+    <div *ngIf="activeTab === 'directory'" class="table-responsive">
+      <table class="table table-bordered table-hover align-middle p-3">
+        <thead>
+          <tr>
+            <th>Name</th>
+            <th>Department</th>
+            <th>Contact</th>
+          </tr>
+        </thead>
+
+        <tbody>
+          <tr *ngFor="let item of directoryData">
+            <td>{{ item.name }}</td>
+            <td>{{ item.department }}</td>
+            <td>{{item.email}}</td>
+            <td>{{ item.phone }}</td>
+          </tr>
+        </tbody>
+
+      </table>
+    </div>
+
+    <!-- HELPLINE -->
+    <div *ngIf="activeTab === 'helpline'" class="table-responsive">
+      <table class="table table-bordered table-hover align-middle">
+        <thead>
+          <tr>
+            <th>Service</th>
+            <th>Contact</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr *ngFor="let item of helplineData">
+            <td>{{ item.service }}</td>
+            <td>{{ item.contact }}</td>
+          </tr>
+        </tbody>
+
+      </table>
+    </div>
+    <p class="text-muted small mt-2 p-2 text-end">
+      <strong>Source:</strong> Madhubani District Official Website
+    </p>
+  </div>
+
+</section>
